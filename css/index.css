@@ -1,7 +1,7 @@
 @charset "utf-8";
 .first-view {
     height: calc(100vh – 110px);
-    background-image: url(../images/index/bg-main.jpg);
+    background-image: url(../images/index/bg_main.jpg);
     background-repeat: no-repeat;
     background-position: center center;
     background-size: cover; display: flex;
@@ -65,6 +65,7 @@ img{
     margin-right: auto;
     padding-left: 40px;
     padding-right: 40px;
+    display: flex;
     justify-content: space-between;
     align-items: center;
 }
